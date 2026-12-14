@@ -24,6 +24,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_p.mk)
 
 ## Inscreen Fingerprint HAL
 TARGET_HAVE_FOD := true
+TARGET_CUSTOM_UDFPS := true
 
 ## Inherit from beyond2lte device
 $(call inherit-product, device/samsung/beyond2lte/device.mk)
